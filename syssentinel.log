@@ -1,0 +1,19 @@
+2026-12-18 21:19:33,144 INFO start: Python 3.14.4, Windows-10-10.0.19045-SP0, psutil 7.2.2, admin=False
+2026-12-18 21:19:33,486 ERROR monitor: RuntimeError: PdhAddEnglishCounterW failed. Performance counters may be disabled.
+Traceback (most recent call last):
+  File "C:\Users\User\Downloads\syssentinel\syssentinel\monitor.py", line 182, in run_forever
+    sysrow, rows = self.sample()
+                   ~~~~~~~~~~~^^
+  File "C:\Users\User\Downloads\syssentinel\syssentinel\monitor.py", line 102, in sample
+    sw = psutil.swap_memory()
+  File "C:\Users\User\Downloads\syssentinel\.venv\Lib\site-packages\psutil\__init__.py", line 2068, in swap_memory
+    return _psplatform.swap_memory()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\User\Downloads\syssentinel\.venv\Lib\site-packages\psutil\_pswindows.py", line 212, in swap_memory
+    percentswap = cext.swap_percent()
+RuntimeError: PdhAddEnglishCounterW failed. Performance counters may be disabled.
+
+2026-12-18 21:21:47,081 INFO start: Python 3.14.4, Windows-10-10.0.19045-SP0, psutil 7.2.2, admin=False
+2026-12-20 16:11:42,083 INFO start: Python 3.14.4, Windows-10-10.0.19045-SP0, psutil 7.2.2, admin=False
+2026-12-20 21:08:57,365 INFO start: Python 3.14.4, Windows-10-10.0.19045-SP0, psutil 7.2.2, admin=True
+2026-12-20 21:47:22,337 INFO start: Python 3.14.4, Windows-10-10.0.19045-SP0, psutil 7.2.2, admin=True
