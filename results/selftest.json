@@ -1,0 +1,46 @@
+{
+ "machine": {
+  "os": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "ram_gb": 15.7,
+  "python": "3.13.18",
+  "admin": false
+ },
+ "overhead": {
+  "processes": 87,
+  "sample_ms_avg": 7.7,
+  "sample_ms_max": 11.7,
+  "self_cpu_pct_avg": 0.19,
+  "regressions": 0,
+  "skipped_by_prefilter": 644
+ },
+ "false_positives": [],
+ "leak": {
+  "detected_s": 19.0,
+  "evidence": {
+   "slope_mb_per_min": 484.73,
+   "r2": 1.0,
+   "monotonic": 1.0,
+   "private_mb": 165.3,
+   "grew_mb": 156.8,
+   "eta_exhaust_s": 1932
+  }
+ },
+ "handles": {
+  "detected_s": 21.0,
+  "evidence": {
+   "handles_per_min": 11919,
+   "handles": 4183,
+   "r2": 1.0,
+   "note": "process exited"
+  }
+ },
+ "cpu": {
+  "detected_s": 9.0,
+  "evidence": {
+   "avg_core_pct": 356.1,
+   "machine_pct": 89.0,
+   "window_s": 10
+  }
+ }
+}
